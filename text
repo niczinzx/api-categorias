@@ -1,0 +1,11 @@
+explique com palavras simples mas bem explicado:
+pra que serve o desc categoria,
+type module,
+"DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=
+DB_DATABASE=dbLoja" no arquivo .env,
+o arquivo db.js
+
+agora sobre servidor, pra que serve:
+
